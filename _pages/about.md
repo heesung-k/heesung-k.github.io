@@ -9,7 +9,7 @@ redirect_from:
 
 Hi, I am Hee-Sung Kim, a Ph.D. student in the [Department of Computer Science](https://cs.hanyang.ac.kr/) at [Hanyang University](https://www.hanyang.ac.kr/), advised by Prof. [Sungyoon Lee](https://sites.google.com/view/sungyoon-lee/). I received my B.S. in Computer Science from Hanyang University in February 2025.
 
-My research aims to develop improved machine learning methodologies by deepening the understanding of deep learning itself, which is my current focus. I am particularly interested in the implicit bias of optimization, generalization, and training dynamics of neural networks.
+My research aims to develop improved machine learning methodologies by deepening the understanding of deep learning itself, which is my current focus. I am particularly interested in generalization, the implicit bias of optimization, and training dynamics of neural networks.
 
 I am currently looking for **research internship** opportunities in 2027 (flexible timing).
 
