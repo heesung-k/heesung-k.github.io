@@ -43,15 +43,11 @@ Publications
 * **Languages**: Korean (native), English (proficient) -->
 
 
-<!-- 
-나중에 추가할 만한 섹션들 (지금은 비워두거나 주석 처리):
-
 Honors and Awards
 ======
-* (수상 경력이 생기면 여기에 추가)
+* **Master's Excellence Scholarship in Science and Engineering**, Ministry of Science and ICT & Korea Student Aid Foundation (KOSAF) (2026 - Present)
+* **Full-Tuition Scholarship** for the M.S./Ph.D. integrated program, Hanyang University (Mar 2025 - Present)
 
-
--->
 
 Talks/Presentations
 ======
@@ -62,7 +58,8 @@ Talks/Presentations
 
 Teaching
 ======
-* Teaching Assistant, *AI Paper Research* (인공지능논문연구), Hanyang University (Fall 2026)
+* Teaching Assistant, *Introduction to Machine Learning Theory*, Hanyang University (Fall 2026)
+* Teaching Assistant, *Deep Learning Methods and Applications*, Hanyang University (Spring 2025)
 
 
 Service
