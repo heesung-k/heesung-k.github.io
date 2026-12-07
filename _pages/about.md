@@ -9,7 +9,7 @@ redirect_from:
 
 Hi, I am Hee-Sung Kim, a Ph.D. student in the [Department of Computer Science](https://cs.hanyang.ac.kr/) at [Hanyang University](https://www.hanyang.ac.kr/), advised by Prof. [Sungyoon Lee](https://sites.google.com/view/sungyoon-lee/). I received my B.S. in Computer Science from Hanyang University in February 2025.
 
-My research aims to develop improved machine learning methodologies by deepening the understanding of deep learning itself, which is my current focus. I am particularly interested in generalization, the implicit bias of optimization, and training dynamics of neural networks.
+My research aims to understand why deep learning generalizes, and to turn this understanding into better methods. I see optimization as key: beyond which minimum is selected, the training trajectory itself shapes generalization. Recently, I have been studying how large step sizes regularize the learned predictor through Edge-of-Stability oscillations, using solvable deep linear models.
 
 I am currently looking for **research internship** opportunities in 2027 (flexible timing).
 
@@ -37,11 +37,6 @@ Selected Publications
 * **Inconsistency-Aware Minimization: Improving Generalization with Unlabeled Data**<br>
   **Hee-Sung Kim**, Hyeonseong Kim, Sungyoon Lee.<br>
   International Conference on Machine Learning (ICML), 2026. [[paper]](https://openreview.net/forum?id=icRbM5ArwW) [[arXiv]](https://arxiv.org/abs/2605.31324) [[poster]](/files/IAM_Poster.pdf) [[slides]](/files/IAM_Slide.pdf)
-
-Research Interests
-======
-Currently working on understanding how large learning rates and sharpness-aware methods shape what neural networks learn.
-
 
 Education
 ======
