@@ -9,65 +9,11 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* **Hanyang University**, Seoul, South Korea (Mar 2025 - Present)
-  * M.S./Ph.D. integrated program in Computer Science
-  * Advisor: Prof. [Sungyoon Lee](https://sites.google.com/view/sungyoon-lee/) (LRNING Lab)
+<p>
+  <a class="btn btn--primary" href="{{ base_path }}/files/cv_Hee-Sung_Kim.pdf" download>Download CV (PDF)</a>
+  <a class="btn btn--inverse" href="{{ base_path }}/files/cv_Hee-Sung_Kim.pdf" target="_blank" rel="noopener">Open in new tab</a>
+</p>
 
-* **Hanyang University**, Seoul, South Korea (Mar 2021 - Feb 2025)
-  * B.S. in Computer Science
+<iframe src="{{ base_path }}/files/cv_Hee-Sung_Kim.pdf#view=FitH" title="CV of Hee-Sung Kim" style="width:100%; height:85vh; min-height:700px; border:1px solid #ddd;"></iframe>
 
-
-Research Interests
-======
-* Implicit bias of optimization
-* Generalization in deep learning
-* Training dynamics of neural networks
-* Edge of Stability
-* Flat-minima methods 
-
-Publications
-======
-*[C] Conference · [J] Journal · [W] Workshop*
-
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-
-
-<!-- Skills
-======
-* **Programming**: Python, PyTorch, JAX
-* **Research**: Empirical study of neural network training, theoretical analysis of optimization
-* **Languages**: Korean (native), English (proficient) -->
-
-
-Honors and Awards
-======
-* **Outstanding AI Research Award**, HY-IAA AI Research Spotlight, Hanyang University (2026)
-* **Master's Excellence Scholarship in Science and Engineering**, Ministry of Science and ICT & Korea Student Aid Foundation (KOSAF) (2026 - Present)
-* **Full-Tuition Scholarship** for the M.S./Ph.D. integrated program, Hanyang University (Mar 2025 - Present)
-
-
-Talks/Presentations
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-
-
-Teaching
-======
-* Teaching Assistant, *Introduction to Machine Learning Theory*, Hanyang University (Fall 2026)
-* Teaching Assistant, *Deep Learning Methods and Applications*, Hanyang University (Spring 2025)
-
-
-Service
-======
-* Volunteer, NeurIPS 2026
-
-
----
-
-*Last updated: December 2026*
+<p style="font-size:0.85em;">If the PDF does not display, <a href="{{ base_path }}/files/cv_Hee-Sung_Kim.pdf">download it here</a>.</p>

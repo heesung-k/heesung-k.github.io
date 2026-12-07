@@ -1,0 +1,100 @@
+% CV of Hee-Sung Kim
+% Build:  cd _cv && latexmk -pdf cv.tex && cp cv.pdf ../files/cv_Hee-Sung_Kim.pdf
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.9in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor,needspace}
+\usepackage[hidelinks]{hyperref}
+\definecolor{linkblue}{RGB}{20,20,140}
+\newcommand{\lk}[2]{\href{#1}{\textcolor{linkblue}{#2}}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\renewcommand{\arraystretch}{1.05}
+
+% Section: small-caps label in a left column, content on the right
+\newenvironment{cvsection}[1]
+  {\needspace{5\baselineskip}\begin{list}{}{\setlength{\leftmargin}{1.5in}\setlength{\labelwidth}{1.35in}%
+     \setlength{\labelsep}{0.15in}\setlength{\topsep}{0pt}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}%
+     \renewcommand{\makelabel}[1]{\raisebox{0pt}[\height][0pt]{\parbox[t]{\labelwidth}{\scshape\raggedright ##1}}\hfil}}%
+   \item[#1]}
+  {\end{list}\vspace{0.9em}}
+\newcommand{\dated}[2]{#1\hfill #2\par}
+\newcommand{\pub}[4]{% tag, title (linked), authors, venue
+  \noindent\makebox[2.1em][l]{[#1]}\parbox[t]{\dimexpr\linewidth-2.1em\relax}{\raggedright #2\\ #3\\ \textit{#4}}\par\vspace{0.45em}}
+\newcommand{\me}{\textbf{Hee-Sung Kim}}
+
+\begin{document}
+
+{\large\textbf{Hee-Sung Kim}}\hfill{\large\textbf{Curriculum Vitae} (updated: December 7, 2026)}
+\vspace{1.4em}
+
+\begin{cvsection}{Contact\\Information}
+  Department of Computer Science, Hanyang University\\
+  222 Wangsimni-ro, Seongdong-gu, Seoul 04763, Republic of Korea\\
+  \lk{https://heesung-k.github.io}{Homepage} /
+  \lk{mailto:muwonijr@hanyang.ac.kr}{muwonijr@hanyang.ac.kr} /
+  \lk{https://scholar.google.com/citations?user=S0N48zMAAAAJ}{Google Scholar} /
+  \lk{https://github.com/heesung-k}{GitHub}
+\end{cvsection}
+
+\begin{cvsection}{Education}
+  \textbf{\lk{https://www.hanyang.ac.kr/}{Hanyang University}}, Seoul, Republic of Korea\\
+  \hspace*{1em}\dated{M.S./Ph.D. Integrated Program in \lk{https://cs.hanyang.ac.kr/}{Computer Science}}{Mar. 2025 -- Present}
+  \hspace*{2em}Advisor: \lk{https://sites.google.com/view/sungyoon-lee/}{Sungyoon Lee} (\lk{https://lrning.hanyang.ac.kr}{LRNING})\\
+  \hspace*{1em}\dated{B.S. in Computer Science}{Mar. 2021 -- Feb. 2025}
+\end{cvsection}
+
+\begin{cvsection}{Research\\Interests}
+  Implicit Bias of Optimization / Large Step Sizes and Edge of Stability / Sharpness-Aware and Flat-Minima Methods / Generalization in Deep Learning / Training Dynamics of Neural Networks
+\end{cvsection}
+
+\begin{cvsection}{Publications \&\\Workshops}
+  C: Conference, W: Workshop, J: Journal\par\vspace{0.5em}
+  \pub{W}{\lk{https://openreview.net/forum?id=yvPaorXXDl}{From Curvature to Scaling Laws: Atomic-Norm Regularization Paths in Quadratic Feature Learning}}
+      {\me, Sungyoon Lee}
+      {NeurIPS 2026 Workshop; OPT (Optimization for Machine Learning)}
+  \pub{W}{\lk{https://openreview.net/forum?id=PnHMyT7qP2}{A Simple and Efficient Measure of Loss Landscape Curvature}}
+      {\me, Sungyoon Lee}
+      {ICML 2026 Workshop; HiLD (High-dimensional Learning Dynamics)}
+  \pub{C}{\lk{https://arxiv.org/abs/2606.05219}{Gradient Descent with Large Step Size Restores Symmetry in Deep Linear Networks with Multi-Pathway}}
+      {\me, Sungyoon Lee}
+      {International Conference on Machine Learning (ICML), 2026}
+  \pub{C}{\lk{https://arxiv.org/abs/2605.31324}{Inconsistency-Aware Minimization: Improving Generalization with Unlabeled Data}}
+      {\me, Hyeonseong Kim, Sungyoon Lee}
+      {International Conference on Machine Learning (ICML), 2026}
+  \pub{J}{\lk{https://www.cell.com/iscience/fulltext/S2589-0042(25)02288-6}{Deep Learning-Based Diagnosis of Temporomandibular Joint Osteoarthritis Using Whole-Body Bone Scans}}
+      {Yeon-Hee Lee, \me, Seonggwang Jeon, Q-Schick Auh, Il Ki Hong, Sunju Choi, Fernando Guastaldi, Hyungsoon Im, Yung-Kyun Noh, Akhilanand Chaurasia}
+      {iScience, 2025}
+  \pub{J}{\lk{https://www.nature.com/articles/s41598-025-29749-x}{Clinical Features and Subgroup Patterns in Elderly and Super-Elderly TMD Patients}}
+      {Yeon-Hee Lee et al.\ (including \me)}
+      {Scientific Reports, 2025}
+\end{cvsection}
+
+\begin{cvsection}{Honors \&\\Awards}
+  \dated{Outstanding AI Research Award}{2026}
+  \hspace*{1em}HY-IAA AI Research Spotlight, Hanyang University\\
+  \dated{Master's Excellence Scholarship in Science and Engineering}{2026 -- Present}
+  \hspace*{1em}Ministry of Science and ICT \& Korea Student Aid Foundation (KOSAF)\\
+  \dated{Full-Tuition Scholarship}{Mar. 2025 -- Present}
+  \hspace*{1em}M.S./Ph.D. Integrated Program, Hanyang University\par
+\end{cvsection}
+
+\begin{cvsection}{Presentations}
+  \dated{Poster, OPT Workshop at NeurIPS 2026, Sydney, Australia}{Dec. 2026}
+  \dated{Poster, LeT Workshop 2026, POSTECH, Pohang, Korea}{Oct. 2026}
+  \dated{Poster, HiLD Workshop at ICML 2026, Seoul, Korea}{Jul. 2026}
+  \dated{Posters ($\times$2), ICML 2026, Seoul, Korea}{Jul. 2026}
+\end{cvsection}
+
+\begin{cvsection}{Teaching}
+  Teaching Assistant, Hanyang University\\
+  \hspace*{1em}\dated{Introduction to Machine Learning Theory}{Fall 2026}
+  \hspace*{1em}\dated{Deep Learning Methods and Applications}{Spring 2025}
+\end{cvsection}
+
+\begin{cvsection}{Service}
+  \dated{Volunteer, NeurIPS 2026}{Dec. 2026}
+\end{cvsection}
+
+\end{document}

@@ -15,6 +15,8 @@ I am currently looking for **research internship** opportunities in 2027 (flexib
 
 I'm always happy to chat about these topics — or anything else. Feel free to [email](mailto:muwonijr@hanyang.ac.kr) me, no formality needed.
 
+[Download CV (PDF)](/files/cv_Hee-Sung_Kim.pdf){: .btn .btn--primary}
+
 
 News
 ======
