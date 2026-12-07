@@ -8,4 +8,4 @@ date: 2026-10-07
 location: "POSTECH, Pohang, South Korea"
 ---
 
-Upcoming poster presentation at the [LeT Workshop 2026](https://let-workshop.github.io/2026/) (October 7, 17:20–18:20).
+Poster presentation at the [LeT Workshop 2026](https://let-workshop.github.io/2026/) (October 7, 2026).

@@ -60,20 +60,16 @@ Talks/Presentations
   {% endfor %}</ul>
 
 
-<!--
-
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+* Teaching Assistant, *AI Paper Research* (인공지능논문연구), Hanyang University (Fall 2026)
 
 
 Service
 ======
-* (학회 reviewer 경험이 생기면 여기에 추가)
--->
+* Volunteer, NeurIPS 2026
+
 
 ---
 
-*Last updated: July 2026*
+*Last updated: December 2026*
