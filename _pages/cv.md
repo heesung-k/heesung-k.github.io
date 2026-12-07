@@ -45,6 +45,7 @@ Publications
 
 Honors and Awards
 ======
+* **Outstanding AI Research Award**, HY-IAA AI Research Spotlight, Hanyang University (2026)
 * **Master's Excellence Scholarship in Science and Engineering**, Ministry of Science and ICT & Korea Student Aid Foundation (KOSAF) (2026 - Present)
 * **Full-Tuition Scholarship** for the M.S./Ph.D. integrated program, Hanyang University (Mar 2025 - Present)
 
