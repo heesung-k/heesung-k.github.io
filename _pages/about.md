@@ -30,13 +30,13 @@ News
 
 Selected Publications
 ======
-* **Gradient Descent with Large Step Size Restores Symmetry in Deep Linear Networks with Multi-Pathway**<br>
+* <span class="venue-badge venue-badge--conf">ICML 2026</span> **Gradient Descent with Large Step Size Restores Symmetry in Deep Linear Networks with Multi-Pathway**<br>
   **Hee-Sung Kim**, Sungyoon Lee.<br>
-  International Conference on Machine Learning (ICML), 2026. [[paper]](https://openreview.net/forum?id=CVXqBkLF5y) [[arXiv]](https://arxiv.org/abs/2606.05219) [[poster]](/files/GD_DLNwithMP_Poster.pdf) [[slides]](/files/GD_DLNwithMP_Slide.pdf)
+  [[paper]](https://openreview.net/forum?id=CVXqBkLF5y) [[arXiv]](https://arxiv.org/abs/2606.05219) [[poster]](/files/GD_DLNwithMP_Poster.pdf) [[slides]](/files/GD_DLNwithMP_Slide.pdf)
 
-* **Inconsistency-Aware Minimization: Improving Generalization with Unlabeled Data**<br>
+* <span class="venue-badge venue-badge--conf">ICML 2026</span> **Inconsistency-Aware Minimization: Improving Generalization with Unlabeled Data**<br>
   **Hee-Sung Kim**, Hyeonseong Kim, Sungyoon Lee.<br>
-  International Conference on Machine Learning (ICML), 2026. [[paper]](https://openreview.net/forum?id=icRbM5ArwW) [[arXiv]](https://arxiv.org/abs/2605.31324) [[poster]](/files/IAM_Poster.pdf) [[slides]](/files/IAM_Slide.pdf)
+  [[paper]](https://openreview.net/forum?id=icRbM5ArwW) [[arXiv]](https://arxiv.org/abs/2605.31324) [[poster]](/files/IAM_Poster.pdf) [[slides]](/files/IAM_Slide.pdf)
 
 Education
 ======
