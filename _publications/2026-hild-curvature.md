@@ -2,7 +2,7 @@
 title: "A Simple and Efficient Measure of Loss Landscape Curvature"
 collection: publications
 permalink: /publication/2026-hild-curvature
-category: ml
+category: workshops
 excerpt: 'A scalable directional-curvature measure and forward-pass estimators for tracking Edge-of-Stability dynamics without Hessian-vector products.'
 date: 2026-07-10
 venue: 'ICML Workshop on High-dimensional Learning Dynamics (HiLD)'

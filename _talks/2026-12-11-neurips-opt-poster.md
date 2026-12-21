@@ -8,6 +8,6 @@ date: 2026-12-11
 location: "Sydney, Australia"
 ---
 
-Poster presentation at the NeurIPS 2026 Workshop on Optimization for Machine Learning (Poster Session 2).
+Poster presentation at the NeurIPS 2026 Workshop on Optimization for Machine Learning.
 
 [[publication]](/publication/2026-opt-atomic-norm) [[OpenReview]](https://openreview.net/forum?id=yvPaorXXDl)

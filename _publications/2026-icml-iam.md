@@ -1,10 +1,9 @@
 ---
 collection: publications
-category: conferences 
 title: "Inconsistency-Aware Minimization: Improving Generalization with Unlabeled Data"
 permalink: /publication/2026-icml-iam
 excerpt: 'We recover SAM''s flat-minima bias from unlabeled data alone by regularizing local inconsistency, enabling flat-minima methods for semi- and self-supervised learning.'
-category: ml
+category: conferences
 date: 2026-07-07
 venue: 'ICML'
 publication_type: conference
@@ -24,7 +23,7 @@ citation: |-
   }
 ---
 
-**Authors:** **Hee-Sung Kim**, Hyeonsung Kim, Sungyoon Lee
+**Authors:** **Hee-Sung Kim**, Hyeonseong Kim, Sungyoon Lee
 
 **Venue:** International Conference on Machine Learning (ICML), 2026
 

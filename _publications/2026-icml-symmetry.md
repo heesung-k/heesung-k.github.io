@@ -2,7 +2,6 @@
 title: "Gradient Descent with Large Step Size Restores Symmetry in Deep Linear Networks with Multi-Pathway"
 collection: publications
 permalink: /publication/2026-icml-symmetry
-category: conferences 
 excerpt: 'Large-step gradient descent at the Edge of Stability overrides the winner-takes-all architectural bias of multi-pathway deep linear networks, restoring shared representations across parallel pathways.'
 date: 2026-07-09
 venue: 'ICML'
@@ -21,7 +20,7 @@ citation: |-
   year={2026},
   url={https://openreview.net/forum?id=CVXqBkLF5y}
   }
-category: ml
+category: conferences
 ---
 
 **Authors:** **Hee-Sung Kim**, Sungyoon Lee

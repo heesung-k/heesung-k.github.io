@@ -20,7 +20,7 @@ I'm always happy to chat about these topics — or anything else. Feel free to [
 
 News
 ======
-* **Dec 2026**: Attending **NeurIPS 2026** in Sydney, presenting a poster at the [OPT 2026 workshop](/talks/2026-12-11-neurips-opt-poster).
+* **Dec 2026**: Presented a poster at the [OPT 2026 workshop](/talks/2026-12-11-neurips-opt-poster) at **NeurIPS 2026** in Sydney.
 * **Oct 2026**: Presented a poster at the [LeT Workshop 2026](/talks/2026-10-07-let-workshop-poster) (POSTECH).
 * **Jul 2026**: Presented two papers at **ICML 2026**: [Inconsistency-Aware Minimization](/talks/2026-07-07-icml-iam-poster) and [Gradient Descent with Large Step Size Restores Symmetry in Deep Linear Networks with Multi-Pathway](/talks/2026-07-09-icml-gd-dln-poster).
 * **May 2026**: Two papers accepted to **ICML 2026** as first author! 🎉

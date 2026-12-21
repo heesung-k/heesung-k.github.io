@@ -2,7 +2,7 @@
 title: "From Curvature to Scaling Laws: Atomic-Norm Regularization Paths in Quadratic Feature Learning"
 collection: publications
 permalink: /publication/2026-opt-atomic-norm
-category: ml
+category: workshops
 excerpt: 'How a curvature (Gauss–Newton) penalty translates into an atomic-norm regularizer in quadratic feature learning, and how its strength scales with width.'
 date: 2026-12-11
 venue: 'NeurIPS Workshop on Optimization for Machine Learning (OPT)'

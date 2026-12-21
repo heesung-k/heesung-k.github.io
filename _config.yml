@@ -35,7 +35,7 @@ author:
   # Academic websites
   academia         : # URL
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : " https://scholar.google.com/citations?user=S0N48zMAAAAJ&hl=ko"
+  googlescholar    : "https://scholar.google.com/citations?user=S0N48zMAAAAJ&hl=ko"
   inspire-hep      : # URL
   impactstory      : # URL
   orcid            : # URL - Update with the correct link to your profile
@@ -83,9 +83,12 @@ author:
   zhihu            : # Username
 
 publication_category:
-  ml:
-    title: 'Machine Learning'
-    permalink: /category/ml/
+  conferences:
+    title: 'Conference Papers'
+    permalink: /category/conferences/
+  workshops:
+    title: 'Workshop Papers'
+    permalink: /category/workshops/
   earlier:
     title: 'Earlier Work (Medical AI)'
     permalink: /category/earlier/

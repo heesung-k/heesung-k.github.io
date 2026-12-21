@@ -399,3 +399,9 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+/* Buttons inside page content should not get the link underline */
+.page__content a.btn,
+.page__content a.btn:hover {
+  text-decoration: none;
+}
