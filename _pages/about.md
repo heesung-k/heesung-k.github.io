@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Hi, I am Hee-Sung Kim, a Ph.D. student in the [Department of Computer Science](https://cs.hanyang.ac.kr/) at [Hanyang University](https://www.hanyang.ac.kr/), advised by Prof. [Sungyoon Lee](https://lrning.hanyang.ac.kr). I received my B.S. in Computer Science from Hanyang University in February 2025.
+Hi, I am Hee-Sung Kim (김희성), a Ph.D. student in the [Department of Computer Science](https://cs.hanyang.ac.kr/) at [Hanyang University](https://www.hanyang.ac.kr/), advised by Prof. [Sungyoon Lee](https://lrning.hanyang.ac.kr). I received my B.S. in Computer Science from Hanyang University in February 2025.
 
 My research aims to understand why deep learning generalizes, and to turn this understanding into better methods. I see optimization as key: beyond which minimum is selected, the training trajectory itself shapes generalization. Recently, I have been studying how large step sizes regularize the learned predictor through Edge-of-Stability oscillations, using solvable deep linear models.
 

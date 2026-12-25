@@ -14,4 +14,22 @@
 <link rel="icon" href="/images/favicon.ico"/>
 <meta name="theme-color" content="#ffffff"/>
 
+{% if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Hee-Sung Kim",
+  "alternateName": ["김희성", "Heesung Kim"],
+  "url": {{ site.url | jsonify }},
+  "affiliation": {"@type": "CollegeOrUniversity", "name": "Hanyang University", "alternateName": "한양대학교"},
+  "sameAs": [
+    "https://scholar.google.com/citations?user=S0N48zMAAAAJ",
+    "https://github.com/heesung-k",
+    "https://www.linkedin.com/in/heesung-k"
+  ]
+}
+</script>
+{% endif %}
+
 <!-- end custom head snippets -->
